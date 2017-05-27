@@ -9,6 +9,6 @@
 
 # Map (optional app dependency)
 
-    pip install cython pandas
+    pip install cython pandas pygame
     pip install kivy  # (až po Cythonu!)
     garden install mapview
