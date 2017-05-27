@@ -1,3 +1,4 @@
 ## Debian / Ubuntu
 `apt-get install python3-gi-cairo python3-matplotlib python3-cairo`
+
 `pip3 install physt`
