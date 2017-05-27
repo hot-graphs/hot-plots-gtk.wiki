@@ -12,3 +12,7 @@
     pip install cython pandas pygame
     pip install kivy  # (až po Cythonu!)
     garden install mapview
+
+# Generování dat
+
+pandas 0.20 (0.18 nefunguje s nějakým buffer overflow)
