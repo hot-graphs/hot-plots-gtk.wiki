@@ -6,3 +6,8 @@
 # GIS
 
     pip install notebook fiona shapely pandas
+
+# Map (optional app dependency)
+
+   pip install cython
+   pip install kivy  # (až po Cythonu!)
