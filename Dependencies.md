@@ -11,3 +11,4 @@
 
     pip install cython pandas
     pip install kivy  # (až po Cythonu!)
+    garden install mapview
