@@ -9,5 +9,5 @@
 
 # Map (optional app dependency)
 
-    pip install cython
+    pip install cython pandas
     pip install kivy  # (až po Cythonu!)
