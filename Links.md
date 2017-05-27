@@ -8,7 +8,6 @@ Teplotní mapa, např.:
 
 * http://gis.brno.cz/arcgis/rest/services/PUBLIC/teplotni_mapy/MapServer/export?bbox=-594866.24%2C-1153501.184%2C-592817.9839999999%2C-1151452.9279999998&bboxSR=5514&layers=show%3A0&layerDefs=&size=2048%2C2048&imageSR=5514&format=png&transparent=true&dpi=90&time=&layerTimeOptions=&dynamicLayers=&gdbVersion=&mapScale=&rotation=&f=html
 
-GISový portál
-* http://gis.brno.cz/portal/
+GISový portál - http://gis.brno.cz/portal/
 * Městská zeleň
 * Teploty povrchu
