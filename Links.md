@@ -14,3 +14,6 @@ GISový portál - http://gis.brno.cz/portal/
 
 ## Brno GIS export
 * Exportní stránka: http://gis.brno.cz/arcgis/rest/services/PUBLIC/pasport_zelene/MapServer/export?bbox=-601885.3090766314%2C-1162995.8913748763%2C-601799.4516132497%2C-1162967.5809015888&bboxSR=&layers=&layerDefs=&size=&imageSR=&format=png&transparent=false&dpi=&time=&layerTimeOptions=&dynamicLayers=&gdbVersion=&mapScale=&rotation=&f=html
+
+## Open Street Map CZ
+* http://download.geofabrik.de/europe/czech-republic-latest-free.shp.zip
