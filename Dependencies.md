@@ -19,4 +19,4 @@ pandas 0.20 (0.18 nefunguje s nějakým buffer overflow)
 
 # Dokumentace
 
-    pip install sphinx numpydoc
+    pip install sphinx numpydoc sphinx_rtd_theme
